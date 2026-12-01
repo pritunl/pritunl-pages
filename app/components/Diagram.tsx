@@ -88,6 +88,7 @@ function DiagramEdit({ nodes: initialNodes, edges, className }: Props) {
 					edgeTypes={diagramEdgeTypes}
 					fitView
 					fitViewOptions={{ padding: 0.05 }}
+					minZoom={0.1}
 					proOptions={{ hideAttribution: true }}
 					nodesDraggable={true}
 					nodesConnectable={false}
@@ -142,6 +143,7 @@ export default function Diagram({ nodes, edges, className }: Props) {
 					edgeTypes={diagramEdgeTypes}
 					fitView
 					fitViewOptions={{ padding: 0.05 }}
+					minZoom={0.1}
 					proOptions={{ hideAttribution: true }}
 					nodesDraggable={false}
 					nodesConnectable={false}
